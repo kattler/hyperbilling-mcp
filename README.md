@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/kattler"><img src="https://raw.githubusercontent.com/kattler/assets/main/logos/cow/cow-head-green.svg" width="96" alt="kattler"></a></p>
+
 # hyperbilling-mcp
 
 [![Container](https://img.shields.io/badge/ghcr.io-hyperbilling--mcp-black?style=flat-square&logo=docker&logoColor=white)](https://github.com/kattler/hyperbilling-mcp/pkgs/container/hyperbilling-mcp)
