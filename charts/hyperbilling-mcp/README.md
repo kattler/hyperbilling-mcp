@@ -1,6 +1,6 @@
 # hyperbilling-mcp
 
-![Version: 0.1.1](https://img.shields.io/badge/Version-0.1.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.1.1](https://img.shields.io/badge/AppVersion-0.1.1-informational?style=flat-square)
+![Version: 0.1.2](https://img.shields.io/badge/Version-0.1.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 0.1.2](https://img.shields.io/badge/AppVersion-0.1.2-informational?style=flat-square)
 
 Model Context Protocol server for the Megazone HyperBilling Open API
 
@@ -39,7 +39,7 @@ helm install hyperbilling-mcp oci://ghcr.io/kattler/charts/hyperbilling-mcp -f v
 Install a specific version:
 
 ```console
-helm install hyperbilling-mcp oci://ghcr.io/kattler/charts/hyperbilling-mcp --version 0.1.1
+helm install hyperbilling-mcp oci://ghcr.io/kattler/charts/hyperbilling-mcp --version 0.1.2
 ```
 
 ### Install from local chart
@@ -47,7 +47,7 @@ helm install hyperbilling-mcp oci://ghcr.io/kattler/charts/hyperbilling-mcp --ve
 Download hyperbilling-mcp chart and install from local directory:
 
 ```console
-helm pull oci://ghcr.io/kattler/charts/hyperbilling-mcp --untar --version 0.1.1
+helm pull oci://ghcr.io/kattler/charts/hyperbilling-mcp --untar --version 0.1.2
 helm install hyperbilling-mcp ./hyperbilling-mcp
 ```
 

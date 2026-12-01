@@ -2,6 +2,17 @@
 
 Notable changes to hyperbilling-mcp, newest first. Entries are headed by the image version and its release date as `YYYY-MM-DD KST`. Chart-only changes are listed under the chart version.
 
+## 0.1.2 (2026-12-01 KST)
+
+### Changed
+
+- The documentation page is built with vite 8.4.0 and `@types/react` 19.3.3.
+
+### Chart 0.1.2
+
+- `appVersion` 0.1.2.
+- The values table in the chart README is back in file order.
+
 ## 0.1.1 (2026-11-28 KST)
 
 ### Security
